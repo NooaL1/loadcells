@@ -1,4 +1,4 @@
-# Skumppa-robotti — load cell -mittausmoduuli
+# MORTTI load cell -mittausmoduuli
 
 Arduino Uno -pohjainen mittausyksikkö joka lukee neljää load cellia ja striimaa painot tietokoneelle. Tarkoitettu skumppaa kaatavan robottikäden lasinhavaitsemiseen ja kaatomäärän valvontaan.
 
